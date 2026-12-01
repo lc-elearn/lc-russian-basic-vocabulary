@@ -100,7 +100,7 @@
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-06-character/dialogue1.png",
+                  "src": "images/lo-06-character/dialogue1.webp",
                   "alt": ""
                 },
                 "audio": {
@@ -128,7 +128,7 @@
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-06-character/dialogue2.png",
+                  "src": "images/lo-06-character/dialogue2.webp",
                   "alt": ""
                 },
                 "audio": {
@@ -153,7 +153,7 @@
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-06-character/dialogue3.png",
+                  "src": "images/lo-06-character/dialogue3.webp",
                   "alt": ""
                 },
                 "audio": {
