@@ -172,7 +172,9 @@ banner already carries the LO title as the page's `<h1>`. Add `"alt"` only when 
 says something the title does not, and never write `"alt": ""`, which the schema rejects.
 The title is printed straight onto the art in one dark ink, in both themes, so **keep
 the art's top-left corner light and calm** behind the title. Dark art there fails
-contrast. Omit `hero` entirely and the banner renders as a plain brand-coloured band.
+contrast. When the art cannot keep that corner light (a night scene, or a busy picture that
+phones crop to its centre), add `"titleBackdrop": true` to `hero`: a light scrim fades down
+behind the title so it reads over any art. Omit `hero` entirely and the banner renders as a plain brand-coloured band.
 `lo-00-example` points at `images/lo-00-example/hero.svg`.
 
 ### Course order has one source: the folder ordinal
@@ -281,6 +283,16 @@ two exercises.
   engines must write it.
 - A tab shows an instruction box of its own only when its `exercise.json` writes
   `content.instructions`. Otherwise the tab has no box.
+- An exercise's own `content.instructions`, outside a tab, and a set's `instructions`
+  over tabs of one engine are followed by that engine's button sentence (what Check,
+  Reset and Show answers do, with their icons). To write that sentence yourself, name a
+  button in bold, for example `Select **Check** when you are done.`; the box then shows
+  your text alone. `""` still hides the box. `**Listen**` and `**Play**` in bold show a
+  small speaker beside the word.
+- Lesson text can name the same controls with `<strong>`: `<strong>Semantic</strong>`,
+  `<strong>Alphabetical</strong>`, `<strong>Hide Russian</strong>`, `<strong>Check</strong>`,
+  `<strong>Listen</strong>` and so on show the control's icon before the word. The list
+  is in `src/components/shell/control-glyphs.ts`; other bold text is unchanged.
 - Each tab keeps its own Check, Reset, Show answers and score. Answers stay when a
   learner switches tabs and back.
 - `media` is the tabs block's (image, audio, transcript), except that audio may come
