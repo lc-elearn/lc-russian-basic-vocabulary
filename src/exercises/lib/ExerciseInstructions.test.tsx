@@ -24,6 +24,14 @@ describe('ExerciseInstructions', () => {
     expect(html).not.toContain('**');
   });
 
+  // Template issue 184: on a phone "Show" ended one line and "answers" began the next.
+  test('keeps each bold button name, with its glyph, on one line', () => {
+    const html = renderToStaticMarkup(
+      <ExerciseInstructions text="Select **Show answers** or **Got it**." />,
+    );
+    expect(html.match(/<strong class="[^"]*whitespace-nowrap/g)).toHaveLength(2);
+  });
+
   // TODO §E21: the pointer goes with the cards' corners once three are turned.
   test('fades the Tap to flip pointer while the corners leave, keeping the words', () => {
     const html = renderToStaticMarkup(
@@ -63,6 +71,25 @@ describe('ExerciseInstructions', () => {
       /<strong[^>]*><svg[^>]*lucide-spline-pointer[^>]*text-primary[^>]*>[\s\S]*?<\/svg>Tap to flip<\/strong>/,
     );
     expect(html).not.toContain('style=');
+  });
+
+  // Maintainer, 2026-11-30: an instruction that says to listen shows the speaker.
+  test('prefixes Listen and Play with a speaker glyph', () => {
+    const html = renderToStaticMarkup(
+      <ExerciseInstructions text="**Listen** first, then **Play** it again." />,
+    );
+    for (const name of ['Listen', 'Play']) {
+      expect(html).toMatch(
+        new RegExp(
+          `<strong[^>]*><svg[^>]*lucide-volume-2[^>]*text-primary[^>]*>[\\s\\S]*?</svg>${name}</strong>`,
+        ),
+      );
+    }
+  });
+
+  test("names the vocabulary's buttons with their glyphs too", () => {
+    const html = renderToStaticMarkup(<ExerciseInstructions text="Use **Alphabetical**." />);
+    expect(html).toMatch(/lucide-arrow-down-a-?z/);
   });
 
   test('bolds an unknown button name without a glyph', () => {
