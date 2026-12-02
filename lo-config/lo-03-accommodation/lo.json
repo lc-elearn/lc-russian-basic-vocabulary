@@ -100,7 +100,7 @@
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-03-accommodation/dialogue1.png",
+                  "src": "images/lo-03-accommodation/dialogue1.webp",
                   "alt": ""
                 },
                 "audio": {
@@ -125,7 +125,7 @@
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-03-accommodation/dialogue2.png",
+                  "src": "images/lo-03-accommodation/dialogue2.webp",
                   "alt": ""
                 },
                 "audio": {
@@ -151,7 +151,7 @@
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-03-accommodation/dialogue3.png",
+                  "src": "images/lo-03-accommodation/dialogue3.webp",
                   "alt": ""
                 },
                 "audio": {
