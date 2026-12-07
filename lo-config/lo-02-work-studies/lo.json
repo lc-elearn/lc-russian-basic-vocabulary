@@ -93,7 +93,7 @@
         },
         {
           "title": "7. Set expressions",
-          "instructions": "Listen to each dialogue, then choose the set expression that fits the line. Select Check to mark your answers, Reset to start over, or Show answers to reveal them.",
+          "instructions": "Listen to each dialogue, then choose the set expression that fits the line.",
           "tabs": [
             {
               "exercise": "15-set-expressions",
@@ -101,19 +101,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-02-work-studies/dialogue1.webp",
-                  "alt": ""
+                  "alt": "A woman glances sideways at a teenage boy typing on a laptop, a book and a pen pushed aside. In his thought bubble, a wolf runs off into a forest."
                 },
                 "audio": {
                   "src": "audio/lo-02-work-studies/dialogues/ruvoc_u2_dia1.mp3",
                   "label": "Диалог 1"
-                },
-                "transcript": [
-                  "— Витя, ты начал готовиться к экзамену?",
-                  "— Ну, мам, времени ещё много. Экзамен только через неделю. Я лучше пока в Фейсбуке посижу.",
-                  "— Не успеешь подготовиться.",
-                  "— Успею. Работа не волк, в лес не убежит.",
-                  "— Смотри сам, ты уже взрослый. Я больше напоминать не буду."
-                ]
+                }
               }
             },
             {
@@ -122,20 +115,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-02-work-studies/dialogue2.webp",
-                  "alt": ""
+                  "alt": "A woman talks to a glum teenage boy, his head on his hand. In his thought bubble, he sits by a pond with a fishing rod, a goldfish swimming near the line."
                 },
                 "audio": {
                   "src": "audio/lo-02-work-studies/dialogues/ruvoc_u2_dia2.mp3",
                   "label": "Диалог 2"
-                },
-                "transcript": [
-                  "<em>Прошла неделя. После экзамена.</em>",
-                  "— Ну как, Витя, сдал экзамен?",
-                  "— Ты знаешь, мам, все вопросы были какие-то странные. Я по некоторым вопросам вообще не знал, что писать.",
-                  "— Витя, это не вопросы были странные, а ты мало готовился. Если бы ты не сидел в социальных сетях, а делом занимался, то и настроение у тебя было бы сейчас другое.",
-                  "— Я думал, что всё будет легко и просто. А на самом деле…",
-                  "— А получилось, как в поговорке, что без труда не вытащить и рыбку из пруда. Ладно, не переживай, в следующий раз умнее будешь."
-                ]
+                }
               }
             },
             {
@@ -144,24 +129,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-02-work-studies/dialogue3.webp",
-                  "alt": ""
+                  "alt": "A worried woman bites her nail beside a sullen young man. In his thought bubble, he stands smiling with his arms out as the wind blows his banknotes away."
                 },
                 "audio": {
                   "src": "audio/lo-02-work-studies/dialogues/ruvoc_u2_dia3.mp3",
                   "label": "Диалог 3"
-                },
-                "transcript": [
-                  "— Мам, дай мне денег.",
-                  "— Артём, папа тебе на прошлой неделе дал тысячу рублей.",
-                  "— Ну, это давно было.",
-                  "— На что ты их потратил?",
-                  "— А я что, помню?",
-                  "— Ну, не могли же деньги просто так исчезнуть. Или ты их потерял? Вспоминай.",
-                  "— Журнал купил, чтобы в метро не скучать, вчера пришлось такси брать – я на лекцию опаздывал, потом купил ручку и тетрадку – я всё дома забыл, на обед в столовой была очередь, а ждать было лень, и я заказал еду в баре. А там знаешь, как дорого!",
-                  "— Сыночек, это называется бросать деньги на ветер.",
-                  "— Мам, ну почему?",
-                  "— Вот когда сам будешь зарабатывать, тогда поймёшь."
-                ]
+                }
               }
             }
           ]

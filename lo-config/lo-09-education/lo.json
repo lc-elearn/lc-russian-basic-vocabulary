@@ -93,7 +93,7 @@
         },
         {
           "title": "7. Set expressions",
-          "instructions": "Listen to each dialogue, then choose the set expression that fits the line. Select Check to mark your answers, Reset to start over, or Show answers to reveal them.",
+          "instructions": "Listen to each dialogue, then choose the set expression that fits the line.",
           "tabs": [
             {
               "exercise": "15-set-expressions",
@@ -101,23 +101,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-09-education/dialogue1.webp",
-                  "alt": ""
+                  "alt": "In a school corridor, a woman with a folder and a teacher in glasses stand together, looking doubtful. Through the classroom door, a boy sits alone at a desk with flashcards and books."
                 },
                 "audio": {
                   "src": "audio/lo-09-education/dialogues/ruvoc_u9_dia1.mp3",
                   "label": "Диалог 1"
-                },
-                "transcript": [
-                  "— Здравствуйте, Нина Николаевна, я мама Саши Васильева. Вы хотели со мной поговорить?",
-                  "— Здравствуйте, Лидия Борисовна. Вы знаете, у Саши снизилась успеваемость. За последний месяц он получил три двойки по английскому.",
-                  "— Да, с английским ему трудно. Ему больше по душе естественные науки, а языки ему даются с трудом. Он жалуется, что не запоминает слова.",
-                  "— А как он делает домашнее задание?",
-                  "— Ммм… Он читает тексты, которые Вы задаёте, выписывает незнакомые слова, делает упражнения.",
-                  "— А он повторяет слова из прошлых уроков? Например, из текстов, которые мы разбирали неделю или, скажем, месяц назад?",
-                  "— Кажется, нет... По крайней мере, я не видела, чтобы он это делал или просил меня проверить его.",
-                  "— Ну, вот видите. Память надо тренировать. Вы ведь знаете, что повторение — мать учения. Обязательно нужно повторять слова. И делать это регулярно, а не от случая к случаю. Мы говорим об этом на уроках. Но, видимо, Саша не прислушивается к моим советам. Может быть, у Вас получится объяснить это Саше.",
-                  "— Я обязательно поговорю с ним."
-                ]
+                }
               }
             },
             {
@@ -126,25 +115,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-09-education/dialogue2.webp",
-                  "alt": ""
+                  "alt": "In a university corridor, a young woman puts a hand on the shoulder of a nervous young man clutching his notes. A feather floats above him; behind, students sit an exam."
                 },
                 "audio": {
                   "src": "audio/lo-09-education/dialogues/ruvoc_u9_dia2.mp3",
                   "label": "Диалог 2"
-                },
-                "transcript": [
-                  "— Привет, Стивен, ты чего такой бледный? Ты как себя чувствуешь? Ты не заболел?",
-                  "— Привет, Алёна, я сегодня почти не спал. Всю ночь повторял глаголы движения. У меня после обеда экзамен по русской грамматике. Волнуюсь ужасно!",
-                  "— Да не волнуйся ты так, ты ведь к экзамену не вчера готовиться начал, а весь семестр старательно занимался. Значит, сдашь.",
-                  "— Ты думаешь?",
-                  "— Я уверена. Только ты успокойся, волнение на экзамене не лучший помощник.",
-                  "— Я постараюсь.",
-                  "— Знаешь, что у нас перед экзаменом желают? Ни пуха ни пера!",
-                  "— Спасибо.",
-                  "— Эх ты, надо отвечать: «К чёрту!»",
-                  "— К чёрту!",
-                  "— Ну вот, совсем другое дело."
-                ]
+                }
               }
             }
           ]
