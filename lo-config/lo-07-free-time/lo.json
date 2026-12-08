@@ -93,34 +93,20 @@
         },
         {
           "title": "7. Set expressions",
-          "instructions": "Listen to each dialogue, then choose the set expression that fits the line. Select Check to mark your answers, Reset to start over, or Show answers to reveal them.",
+          "instructions": "Listen to each dialogue, then choose the set expression that fits the line.",
           "tabs": [
             {
               "exercise": "15-set-expressions",
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-07-free-time/dialogue1.png",
-                  "alt": ""
+                  "src": "images/lo-07-free-time/dialogue1.webp",
+                  "alt": "Two women at a café table: one holds up a sheet of paper with a sly smile, the other gasps in surprise. Behind them, cooks work in the café kitchen."
                 },
                 "audio": {
                   "src": "audio/lo-07-free-time/dialogues/ruvoc_u7_dia1.mp3",
                   "label": "Диалог 1"
-                },
-                "transcript": [
-                  "— Привет, Варя! Как дела? Мы с тобой почему-то совсем не видимся.",
-                  "— Привет, Даша! Я уже полгода работаю только полдня. Вот и видимся меньше.",
-                  "— Вот это новость! Почему? Расскажи!",
-                  "— Я работаю до обеда, а потом еду на курсы кондитеров.",
-                  "— Зачем тебе курсы? О твоих пирожках и пирожных легенды ходят!",
-                  "— Нет предела совершенству. А если серьёзно, я открываю своё кафе. Печь пирожки для друзей и на продажу — это разные вещи.",
-                  "— А как же твоя карьера? Ты ведь уже лет восемь у нас работаешь. Неужели бросишь всё?",
-                  "— Знаешь, Даша, хочу начать с чистого листа. Я если не попробую, потом всю жизнь жалеть буду.",
-                  "— Вот это да! Ты смелая! Я бы не решилась. На открытие кафе позовёшь?",
-                  "— Обязательно!",
-                  "— Удачи тебе!",
-                  "— Спасибо!"
-                ]
+                }
               }
             },
             {
@@ -128,25 +114,13 @@
               "media": {
                 "image": {
                   "kind": "portrait",
-                  "src": "images/lo-07-free-time/dialogue2.png",
-                  "alt": ""
+                  "src": "images/lo-07-free-time/dialogue2.webp",
+                  "alt": "A mother, a teenage girl and a boy eat raspberries from a bowl on a sunny dacha veranda, the boy laughing. Behind them, a grandmother picks raspberries in the garden."
                 },
                 "audio": {
                   "src": "audio/lo-07-free-time/dialogues/ruvoc_u7_dia2.mp3",
                   "label": "Диалог 2"
-                },
-                "transcript": [
-                  "Мама: Ребята, идите есть ягоды!",
-                  "Дочь: Ой, малина, сладкая какая!",
-                  "Сын: Ага, прямо сахарная!",
-                  "Дочь: Мама, это ты на рынке купила?",
-                  "Мама: Нет, бабушка с дачи привезла. Она с утра заезжала, когда вы на тренировке были.",
-                  "Дочь: Малина — пальчики оближешь!",
-                  "Сын: Интересно, почему бабушкина малина такая вкусная? Малина с рынка такой не бывает.",
-                  "Мама: Это потому, что бабушка в дачу всю душу вкладывает. Для неё садоводство — любимое увлечение, а не работа. А вы бы поехали, да и помогли ей в выходные. Там урожай большой!",
-                  "Дочь: Обязательно, мам.",
-                  "Сын: С удовольствием! И малины ещё поедим!"
-                ]
+                }
               }
             }
           ]

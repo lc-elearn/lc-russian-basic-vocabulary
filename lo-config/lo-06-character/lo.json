@@ -93,7 +93,7 @@
         },
         {
           "title": "7. Set expressions",
-          "instructions": "Listen to each dialogue, then choose the set expression that fits the line. Select Check to mark your answers, Reset to start over, or Show answers to reveal them.",
+          "instructions": "Listen to each dialogue, then choose the set expression that fits the line.",
           "tabs": [
             {
               "exercise": "15-set-expressions",
@@ -101,26 +101,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-06-character/dialogue1.webp",
-                  "alt": ""
+                  "alt": "A young man and a young woman look at a tablet that a smiling woman holds up: a beach photo of two identical young women in yellow swimsuits."
                 },
                 "audio": {
                   "src": "audio/lo-06-character/dialogues/ruvoc_u6_dia1.mp3",
                   "label": "Диалог 1"
-                },
-                "transcript": [
-                  "— Привет, девчонки, что это вы смотрите?",
-                  "— Привет, Тимур, Лада показывает свои летние фотографии.",
-                  "— А можно мне взглянуть?",
-                  "— Пожалуйста. Это мы в летнем лагере на Чёрном море.",
-                  "— Ух ты, Лада, это ты? Я тебя с такой причёской не сразу узнал.",
-                  "— Да это не я, а моя сестра Инга.",
-                  "— Надо же, вы похожи как две капли воды. Смотри, у неё и родинка на щеке, как у тебя.",
-                  "— Ага, только у неё на правой щеке, а у меня на левой. Можно сказать, Инга – моя копия.",
-                  "— Почему твоя?",
-                  "— А я старше её на две минуты.",
-                  "— Вы близнецы?",
-                  "— А как ты догадался?"
-                ]
+                }
               }
             },
             {
@@ -129,23 +115,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-06-character/dialogue2.webp",
-                  "alt": ""
+                  "alt": "In a bright office, a young man and a woman in a purple suit smile as a bearded man in a suit laughs and pats a colleague on the shoulder."
                 },
                 "audio": {
                   "src": "audio/lo-06-character/dialogues/ruvoc_u6_dia2.mp3",
                   "label": "Диалог 2"
-                },
-                "transcript": [
-                  "— Привет, Мария! Давно тебя не видел.",
-                  "— Здравствуй, Степан! Да, меня не было несколько дней. Я в командировке была. Только что вернулась.",
-                  "— Ты уже познакомилась с нашим новым начальником? Как он тебе? Думаешь, сработаемся?",
-                  "— Поживём-увидим. Но вообще, мне он симпатичен как человек. Он открытый, общительный.",
-                  "— Да, я заметил. Всем улыбается, женщинам комплименты говорит.",
-                  "— А тебе завидно? Главное, что он тактичный. К сотрудникам относится уважительно. Никого не оскорбляет. Замечания делает по делу.",
-                  "— Ну да, тут ты права. По крайней мере, конфликтов не ищет.",
-                  "— Думаю, сумеем найти общий язык.",
-                  "— Будем надеяться."
-                ]
+                }
               }
             },
             {
@@ -154,22 +129,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-06-character/dialogue3.webp",
-                  "alt": ""
+                  "alt": "By an ironing board, a mother talks to her son, who sits with his arms folded beside a white shirt and tie on a hanger. Through the window, a white crow sits among black crows, with a theatre behind."
                 },
                 "audio": {
                   "src": "audio/lo-06-character/dialogues/ruvoc_u6_dia3.mp3",
                   "label": "Диалог 3"
-                },
-                "transcript": [
-                  "— Артур, где твоя белая рубашка? Давай я тебе её поглажу. Иначе в чём ты завтра пойдёшь с нами в театр на премьеру?",
-                  "— Мама, ты же знаешь, как я ненавижу рубашки и галстуки. Пойду в джинсах и свитере.",
-                  "— Ну вот ещё, не выдумывай! Одеться надо соответствующе.",
-                  "— Не хочу! Внешний вид не главное. Главное, что я вообще с вами в театр иду.",
-                  "— А тут ты не прав. Везде есть свой дресс-код.",
-                  "— Какой ещё дресс–код?",
-                  "— А ты попробуй прийти на футбольный матч в пиджаке и галстуке. И будешь там сидеть как белая ворона. Представил себе? Вот так же глупо ты будешь выглядеть в джинсах и свитере в театре.",
-                  "— Ладно, мама, вот моя рубашка. Только, пожалуйста, в следующий раз идите в театр без меня."
-                ]
+                }
               }
             }
           ]
