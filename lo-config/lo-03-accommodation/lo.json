@@ -93,7 +93,7 @@
         },
         {
           "title": "7. Set expressions",
-          "instructions": "Listen to each dialogue, then choose the set expression that fits the line. Select Check to mark your answers, Reset to start over, or Show answers to reveal them.",
+          "instructions": "Listen to each dialogue, then choose the set expression that fits the line.",
           "tabs": [
             {
               "exercise": "15-set-expressions",
@@ -101,23 +101,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-03-accommodation/dialogue1.webp",
-                  "alt": ""
+                  "alt": "A woman at her front door welcomes a friend with a suitcase. In a thought bubble, the friend relaxes in an armchair with her feet up."
                 },
                 "audio": {
                   "src": "audio/lo-03-accommodation/dialogues/ruvoc_u3_dia1.mp3",
                   "label": "Диалог 1"
-                },
-                "transcript": [
-                  "— Привет, Лариса, как хорошо, что ты приехала.",
-                  "— Здравствуй, Ирина.",
-                  "— Проходи, не стой в дверях. Давай свой чемодан.",
-                  "— Спасибо. Я соскучилась ужасно.",
-                  "— Я тоже. Думала, не дождусь тебя. Мне с работы позвонили, сказали, что нужно срочно приехать.",
-                  "— Ну вот, так всегда. Можно подумать, к тебе лучшая подруга каждый день из Владивостока приезжает.",
-                  "— Ничего, мы с тобой потом поговорим. А ты пока отдыхай. Устала, наверное, с дороги? В ванной найдёшь полотенце, еда – в холодильнике, на плите – свежий борщ. В общем, не стесняйся, чувствуй себя как дома. Если будут вопросы, звони.",
-                  "— А ты скоро вернёшься?",
-                  "— Постараюсь быть к ужину."
-                ]
+                }
               }
             },
             {
@@ -126,24 +115,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-03-accommodation/dialogue2.webp",
-                  "alt": ""
+                  "alt": "A woman chats happily to a smiling man in glasses. In a thought bubble, the two of them sit in armchairs by a cosy fire at home."
                 },
                 "audio": {
                   "src": "audio/lo-03-accommodation/dialogues/ruvoc_u3_dia2.mp3",
                   "label": "Диалог 2"
-                },
-                "transcript": [
-                  "— Ну что, путешественница? Вернулась? Не забыла нас ещё? Как долетела?",
-                  "— Нормально.",
-                  "— Как Лариса?",
-                  "— Замечательно. Работает менеджером в банке.",
-                  "— Ого! Теперь она начальник! А где она сейчас живёт?",
-                  "— Они с мужем живут за городом. Далеко на работу ездить, но зато воздух чистый и места много.",
-                  "— И большой дом?",
-                  "— Двухэтажный, с гаражом, газоном и садом. У меня была отдельная комната. Представляешь, у Ларисы домработница хозяйство ведёт! Так что ни готовить, ни убирать не надо было.",
-                  "— Так ты, наверное, и возвращаться домой не хотела? (хе-хе)",
-                  "— Ну, что ты, наша квартирка хоть и маленькая, но такая уютная. И домработницы у нас нет. Но не зря говорят, в гостях хорошо, а дома лучше."
-                ]
+                }
               }
             },
             {
@@ -152,27 +129,12 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-03-accommodation/dialogue3.webp",
-                  "alt": ""
+                  "alt": "An estate agent shows a young man flats on a board of listings; he scratches his head. In his thought bubble, he holds a small bird in his hands while a crane flies away overhead."
                 },
                 "audio": {
                   "src": "audio/lo-03-accommodation/dialogues/ruvoc_u3_dia3.mp3",
                   "label": "Диалог 3"
-                },
-                "transcript": [
-                  "<em>В агентстве недвижимости</em>",
-                  "— Здравствуйте, я хотел бы снять однокомнатную квартиру. Что вы можете мне предложить?",
-                  "— Выбор однокомнатных квартир сейчас небольшой. Минуточку, я посмотрю в базе данных. Та-а-а-к. Вот есть один вариант: однокомнатная квартира, на 5 этаже девятиэтажного дома. С балконом. Окна выходят на южную сторону.",
-                  "— Хм, звучит неплохо. С мебелью?",
-                  "— Да.",
-                  "— А стиральная машина есть?",
-                  "— Есть. В ванной и туалете недавно был сделан ремонт.",
-                  "— Отлично. И где находится квартира?",
-                  "— В новом микрорайоне. Метро там ещё нет. Но ходит автобус.",
-                  "— Это же целый час до работы! А поближе к центру есть что-нибудь?",
-                  "— Сейчас нет. Можете позвонить недели через две. Возможно, появятся другие варианты.",
-                  "— Нет, лучше синица в руках, чем журавль в небе. А могу я посмотреть эту квартиру?",
-                  "— Да, конечно."
-                ]
+                }
               }
             }
           ]
