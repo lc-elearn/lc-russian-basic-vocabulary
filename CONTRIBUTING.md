@@ -296,7 +296,8 @@ two exercises.
 - Each tab keeps its own Check, Reset, Show answers and score. Answers stay when a
   learner switches tabs and back.
 - `media` is the tabs block's (image, audio, transcript), except that audio may come
-  without a transcript: the exercise's own lines are the text.
+  without a transcript: the exercise's own lines are the text. A picture in a tab always
+  describes itself: its `alt` may not be `""`, even on a portrait.
 - Each exercise is used once per lesson: in one section list or in one tab, never twice.
 - Any engine works in a tab; the exercise showcase (`DEBUG=1` builds) proves each one.
 - A misspelt key fails the build rather than being ignored.
@@ -409,7 +410,7 @@ Plan and decisions:
 
 One recording and a list of what it says, row by row: an alphabet, numbers, a word
 list. While the recording plays, the row being heard is lit. A click anywhere on a row,
-or on its speaker, moves the player to that row and plays only that row, then stops. A
+or on its speaker, moves the player to that row and plays on from there to the end. A
 list of 8 rows or more sits in two columns on a wide screen (first half, second half)
 and one on a phone. Add it as a `blocks/NN-listen-along/block.json` folder, or inside a
 tab as `listenAlong` (below).
