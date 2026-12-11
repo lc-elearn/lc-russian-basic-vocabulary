@@ -3,7 +3,8 @@
   "description": "Discuss festivals and commemoration days, why they matter, national and family traditions, keeping old traditions and creating new ones, and giving presents.",
   "image": "images/lo-04-festivals/card.webp",
   "hero": {
-    "src": "images/lo-04-festivals/hero.webp"
+    "src": "images/lo-04-festivals/hero.webp",
+    "titleBackdrop": true
   },
   "sections": [
     {

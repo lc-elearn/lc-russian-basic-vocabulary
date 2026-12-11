@@ -3,7 +3,8 @@
   "description": "Discuss what success and happiness mean, and how our view of them changes over time.",
   "image": "images/lo-08-happiness-success/card.webp",
   "hero": {
-    "src": "images/lo-08-happiness-success/hero.webp"
+    "src": "images/lo-08-happiness-success/hero.webp",
+    "titleBackdrop": true
   },
   "sections": [
     {

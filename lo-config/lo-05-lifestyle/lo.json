@@ -3,7 +3,8 @@
   "description": "Discuss different lifestyles, healthy and unhealthy habits, coping with daily stress, and why and how our lifestyle is changing.",
   "image": "images/lo-05-lifestyle/card.webp",
   "hero": {
-    "src": "images/lo-05-lifestyle/hero.webp"
+    "src": "images/lo-05-lifestyle/hero.webp",
+    "titleBackdrop": true
   },
   "sections": [
     {
