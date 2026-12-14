@@ -102,7 +102,7 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-09-education/dialogue1.webp",
-                  "alt": "In a school corridor, a woman with a folder and a teacher in glasses stand together, looking doubtful. Through the classroom door, a boy sits alone at a desk with flashcards and books."
+                  "alt": "In a school corridor, a woman and a teacher look doubtful; inside, a boy sits alone with flashcards."
                 },
                 "audio": {
                   "src": "audio/lo-09-education/dialogues/ruvoc_u9_dia1.mp3",
@@ -116,7 +116,7 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-09-education/dialogue2.webp",
-                  "alt": "In a university corridor, a young woman puts a hand on the shoulder of a nervous young man clutching his notes. A feather floats above him; behind, students sit an exam."
+                  "alt": "A young woman comforts a nervous student clutching notes, a feather above him; behind, an exam."
                 },
                 "audio": {
                   "src": "audio/lo-09-education/dialogues/ruvoc_u9_dia2.mp3",

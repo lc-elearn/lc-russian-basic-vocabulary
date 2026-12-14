@@ -102,7 +102,7 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-07-free-time/dialogue1.webp",
-                  "alt": "Two women at a café table: one holds up a sheet of paper with a sly smile, the other gasps in surprise. Behind them, cooks work in the café kitchen."
+                  "alt": "Two women at a café: one holds up a sheet of paper with a sly smile, the other gasps in surprise."
                 },
                 "audio": {
                   "src": "audio/lo-07-free-time/dialogues/ruvoc_u7_dia1.mp3",
@@ -116,7 +116,7 @@
                 "image": {
                   "kind": "portrait",
                   "src": "images/lo-07-free-time/dialogue2.webp",
-                  "alt": "A mother, a teenage girl and a boy eat raspberries from a bowl on a sunny dacha veranda, the boy laughing. Behind them, a grandmother picks raspberries in the garden."
+                  "alt": "A family eats raspberries on a sunny dacha veranda while a grandmother picks more in the garden."
                 },
                 "audio": {
                   "src": "audio/lo-07-free-time/dialogues/ruvoc_u7_dia2.mp3",
